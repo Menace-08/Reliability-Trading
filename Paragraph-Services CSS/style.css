@@ -1,0 +1,54 @@
+#QualityPolicy{
+    font-size: 2rem;
+    color: Black;
+    font-weight: 600;
+    inset: 0;
+    margin:auto;
+    margin-bottom: 50px;
+    width: 600px;
+}
+.page-content{
+    text-align: center;
+    padding: 80px 20px;
+}
+#para{
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 600;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 30px;
+    line-height: 1.8;
+    justify-items: auto;
+    overflow:visible;
+}
+#para2{
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 600;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 30px;
+    line-height: 1.8;
+    justify-items: auto;
+    overflow:visible;
+}
+#para3{
+    font-size: 1.2rem;
+    color: black;
+    font-weight: 600;
+    width: 80%;
+    margin: auto;
+    margin-bottom: 30px;
+    line-height: 1.8;
+    justify-items: auto;
+    overflow:visible;
+}
+/*
+.qualityimage{
+    float: right;
+    width: 300px;
+    height: auto;
+    margin: 0 0 20px 30px;
+}
+*/

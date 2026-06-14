@@ -1,0 +1,86 @@
+.hamburger-menu {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+            min-width: 70px;
+            min-height: 70px;
+            position: fixed;
+            top: 10px;
+            right: 5px;
+            z-index: 9999;
+            opacity: 1;
+        }
+        .hamburger-menu span {
+            width: 37.5px;
+            height: 4.5px;
+            border-radius: 2.5px;
+            background-color: black;
+            display: block;
+        }
+        .hamburger-dropdown {
+            display: none;
+            position: absolute;
+            background-color: darkorange;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            top: calc(100% - 35px);
+            right: calc(100% - 45px);
+            border: 3.25px solid peru;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+            @keyframes fadeIn {
+                from {opacity: 0;}
+                to {opacity: 1;}
+            }
+            /*
+            @keyframes fadeOut {
+                from {opacity: 1;}
+                to {opacity: 0;}
+            }
+                */
+            @media (max-width: 600px) {
+                .hamburger-dropdown {   
+                    right: -50px;
+                }
+            }
+        .hamburger-dropdown a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+            font-weight: bold;
+            margin: 0;
+        }
+        .hamburger-dropdown a:hover {
+            text-decoration: underline;
+            background-color: #f1f1f1;
+            animation: SlideIn 0.5s ease-out;
+            animation: popout 0.5s ease-out;
+            text-decoration-color: black;
+            color: black;
+        }
+        @keyframes SlideIn {
+            from {transform: translateX(-10px); opacity: 0;}
+            to {transform: translateX(0px); opacity: 1;}
+        }
+        @keyframes popout {
+            from {transform: scale(0.95); opacity: 0;}
+            to {transform: scale(1); opacity: 1;}
+            
+        }
+        .hamburger-menu.active .hamburger-dropdown {
+            display: block;
+        }
+        /* Gradient that starts at the right border of the logo and fades to transparent */
+        .top-row {
+            position: sticky;
+            top: 0;
+        }
+        .hamburger-menu:hover .hamburger-dropdown,
+        .hamburger-menu:focus-within .hamburger-dropdown {
+            display: block;
+        }

@@ -1,0 +1,9 @@
+        .page-content p{
+        margin: 0;
+        font-size: 2rem;
+        padding: 0;
+        color: darkorange;
+        font-weight: 600;
+        z-index: 5;
+        width: 350px;
+        }
